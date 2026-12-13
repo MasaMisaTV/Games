@@ -2,6 +2,7 @@ google.com, pub-4252529306744443, DIRECT, f08c47fec0942fa0
 ironsrc.com, 700531, DIRECT
 
 # Unity Ads authorized digital sellers
+undertone.com, 4325, RESELLER
 rubiconproject.com, 17062, RESELLER, 0bfd66d529a55807
 start.io, 131192070, RESELLER
 sharethrough.com, SniqCOMC, RESELLER, d53b998a7bd4ecd2
