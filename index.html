@@ -9,9 +9,37 @@
     h1, h2 { color: #333; }
     .section { margin-bottom: 30px; }
     .sub { font-weight: bold; margin-top: 15px; }
+    .site-home {
+        display: inline-flex;
+        box-sizing: border-box;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: .15em .6em;
+        max-width: 100%;
+        min-height: 48px;
+        padding: 12px 18px;
+        border-radius: 12px;
+        background: #123d5a;
+        color: #fff;
+        font: 700 1rem/1.5 system-ui, sans-serif;
+        text-decoration: none;
+    }
+    .site-home span { white-space: nowrap; }
+    .site-home:hover { background: #205879; }
+    .site-home:focus-visible { outline: 3px solid #146ba3; outline-offset: 4px; }
+    @media (max-width: 480px) {
+        .site-home { width: 100%; padding-inline: 8px; }
+    }
 </style>
 </head>
 <body>
+<nav aria-label="公式サイト">
+  <a class="site-home" href="https://masamisa.com/">
+    <span lang="en">MasaMisaGames</span>
+    <span>公式サイトへ</span>
+  </a>
+</nav>
 
 <h1>MasaMisaGames Privacy Policy / プライバシーポリシー</h1>
 <p><strong>Last Updated / 最終更新日：</strong>2025-11-13<br>
