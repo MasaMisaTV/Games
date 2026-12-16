@@ -89,7 +89,7 @@ window.masaGame.notify=function(op){
     note.style.cssText='position:fixed;top:12%;left:50%;transform:translateX(-50%);background:#142433;color:#ffe4a7;padding:12px;border-radius:15px;pointer-events:none;text-align:center;width:min(360px,90%)';
     document.body.append(note);setTimeout(()=>note.remove(),4000);
     localStorage.setItem(id,'1');
-    if(document.hidden&&'Notification' in window&&Notification.permission==='granted')new Notification(text,{tag:'renda',icon:'./icon.png'});
+    if(document.hidden&&'Notification' in window&&Notification.permission==='granted')new Notification(text,{tag:'renda',icon:'./fukudaruma-817332ee.png'});
    }
   }
   return on?1:0;
