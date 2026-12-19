@@ -166,3 +166,5 @@ media.net, 8CU675N41, RESELLER
 e-planning.net, 79ded3cfca3d3b78, RESELLER, c1ba615865ed87b2
 themediagrid.com, JVHG38, RESELLER, 9fac4a4a87c2a44f
 appnexus.com, 6849, RESELLER
+vungle.com, 6b2628a1dcb2a039ca71156f, DIRECT, c107d686becd2d77
+liftoff.ai, 6b2628a1dcb2a039ca71156f, DIRECT, c107d686becd2d77
